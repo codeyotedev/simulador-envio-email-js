@@ -6,7 +6,7 @@ Aplicación web desarrollada como ejercicio práctico del curso **JavaScript Mod
 
 ## Demo
 
-[Ver el proyecto en GitHub Pages](https://cristhianychr.github.io/simulador-envio-email-js/)
+[Ver el proyecto en GitHub Pages](https://codeyotedev.github.io/simulador-envio-email-js/)
 
 ## Vista previa
 
@@ -68,7 +68,7 @@ No se requiere instalar dependencias para ejecutar la versión incluida en el re
 1. Clona el repositorio:
 
    ```bash
-   git clone https://github.com/cristhianychr/simulador-envio-email-js.git
+   git clone https://github.com/codeyotedev/simulador-envio-email-js.git
    ```
 
 2. Entra en la carpeta:
